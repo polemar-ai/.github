@@ -1,6 +1,6 @@
 # Polemar public profile
 
-This repository contains the public GitHub profile and a fictional worked example. Keep all examples anonymous. Publish only approved brand assets and public links.
+This repository contains Polemar’s public GitHub profile. Keep the introduction brief. Use the approved identity and check public contact details against [polemar.ai](https://polemar.ai/). Do not invent a product, example workflow or public offering. Link a tool only once Polemar publishes it.
 
 ## Editorial review
 
