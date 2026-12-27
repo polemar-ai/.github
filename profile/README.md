@@ -4,4 +4,6 @@
 
 Polemar is an AI-assisted penetration testing company.
 
+## Contact Polemar
+
 **[Visit polemar.ai](https://polemar.ai/)** · [hello@polemar.ai](mailto:hello@polemar.ai)
